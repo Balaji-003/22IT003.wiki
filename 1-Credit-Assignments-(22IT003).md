@@ -1,7 +1,23 @@
 1. Git Installation:
   
-git --version
+   git --version
 
-![Screenshot 2025-02-23 115508](https://github.com/user-attachments/assets/f56928db-9f52-43cc-8399-0cc065fcf431)
+   ![Screenshot 2025-02-23 115508](https://github.com/user-attachments/assets/f56928db-9f52-43cc-8399-0cc065fcf431)
 
+2. Created Github account (Balaji-003)
 
+3. Created Dockerhub account (BalajiV003)
+
+4. Created New Folder(22IT003)
+
+5. Git Initialization Inside 22IT003:
+   
+   ![image](https://github.com/user-attachments/assets/7dbc3703-2bf7-48b6-a99a-d022d95dbe95)
+
+6. Created New Text Document:
+  
+   ![image](https://github.com/user-attachments/assets/cd9dcb5f-1983-46f7-a3ae-d1fb0a19d525)
+
+7. Added the Txt document to git:
+   
+   ![image](https://github.com/user-attachments/assets/8cfcdd58-84d8-4416-8642-37ba45606137)
