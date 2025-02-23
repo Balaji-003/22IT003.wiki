@@ -30,6 +30,10 @@
    
    ![image](https://github.com/user-attachments/assets/a9f6a580-a0d2-489d-b038-b0c130edeb3b)
 
-10. 
+10. git log:
 
    ![image](https://github.com/user-attachments/assets/b76b956d-b5e4-4646-bdb2-3698fa92991f)
+
+11. 
+   
+   ![image](https://github.com/user-attachments/assets/e6456391-6f04-47b4-a27c-7dd6f76eb6a8)
