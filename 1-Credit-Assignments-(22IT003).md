@@ -14,10 +14,18 @@
    
    ![image](https://github.com/user-attachments/assets/7dbc3703-2bf7-48b6-a99a-d022d95dbe95)
 
-6. Created New Text Document:
+6. Created New Text Document(22IT003):
   
    ![image](https://github.com/user-attachments/assets/cd9dcb5f-1983-46f7-a3ae-d1fb0a19d525)
 
-7. Added the Txt document to git:
+7. Added 22IT003(txt file) to git:
    
    ![image](https://github.com/user-attachments/assets/8cfcdd58-84d8-4416-8642-37ba45606137)
+
+8. Configured the username and email-ID in the git:
+
+   ![image](https://github.com/user-attachments/assets/e3b416b9-14e0-4f21-afef-4140da040652)
+
+9. Commited the added txt file:
+   
+   ![image](https://github.com/user-attachments/assets/a9f6a580-a0d2-489d-b038-b0c130edeb3b)
