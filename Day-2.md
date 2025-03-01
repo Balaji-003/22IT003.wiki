@@ -12,5 +12,14 @@
 
 4. Pulling Docker Images from Library(nginx):
 
-   ![image](https://github.com/user-attachments/assets/f13a0174-e67d-4948-a208-5fea9bcadea5)
+   ![image](https://github.com/user-attachments/assets/85494555-e191-42d5-9fca-a168cb0057dc)
+
+5. Pulled Docker Image(hello-world):
+
+   ![image](https://github.com/user-attachments/assets/c3d986e3-6fb3-48d4-93e5-28d8c65d1769)
+
+6. Deleted a Docker Image(nginx):
+
+   ![image](https://github.com/user-attachments/assets/a687353e-0ed4-4ee8-89ef-269c5bebfc9b)
+
 
