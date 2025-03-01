@@ -51,6 +51,15 @@
    ![image](https://github.com/user-attachments/assets/8be396be-cc47-4dad-900b-7ef8f866a669)
 
 14. Run localhost:80 in Browser:
+   
    ![image](https://github.com/user-attachments/assets/1f6e8d7f-fab7-44ad-99e9-b405f3614d6c)
 
-15. 
+15. Docker Login:
+
+   ![image](https://github.com/user-attachments/assets/3d2702e5-5a51-4fad-8a23-6e6c0b765d80)
+
+16. Docker Logout:
+
+   ![image](https://github.com/user-attachments/assets/d0d93e9e-9249-4e99-8462-f21964afc415)
+
+17. 
