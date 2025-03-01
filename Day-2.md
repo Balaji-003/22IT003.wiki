@@ -49,3 +49,8 @@
 13. To Run the Web Application in the container in localhost port:
 
    ![image](https://github.com/user-attachments/assets/8be396be-cc47-4dad-900b-7ef8f866a669)
+
+14. Run localhost:80 in Browser:
+   ![image](https://github.com/user-attachments/assets/1f6e8d7f-fab7-44ad-99e9-b405f3614d6c)
+
+15. 
