@@ -27,4 +27,5 @@
 7. Get Details in localhost:
 
    ![image](https://github.com/user-attachments/assets/6f57768d-170a-4cca-8cd7-d152f902ec6b)
+
    ![image](https://github.com/user-attachments/assets/bcc4daec-aebd-4635-88bb-ccdb6e23a402)
