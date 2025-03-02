@@ -62,4 +62,3 @@
 
    ![image](https://github.com/user-attachments/assets/d0d93e9e-9249-4e99-8462-f21964afc415)
 
-17. 
