@@ -20,4 +20,11 @@
 
    ![image](https://github.com/user-attachments/assets/262ce910-c225-4107-a6f3-adae7ecebe24)
 
-6. 
+6. Docker compose up -d:
+
+   ![image](https://github.com/user-attachments/assets/4b851861-dd16-4bbe-b949-ce82afe76d3d)
+
+7. Get Details in localhost:
+
+   ![image](https://github.com/user-attachments/assets/6f57768d-170a-4cca-8cd7-d152f902ec6b)
+   ![image](https://github.com/user-attachments/assets/bcc4daec-aebd-4635-88bb-ccdb6e23a402)
