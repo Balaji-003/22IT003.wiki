@@ -10,4 +10,11 @@
 
    ![image](https://github.com/user-attachments/assets/0631f6ae-6d9f-43b0-b7fb-6c788b77af31)
 
-4. 
+4. Docker Login:
+
+   ![image](https://github.com/user-attachments/assets/61fdf1e5-b0b8-4a48-a20d-801ab2e1de08)
+
+5. Pushed Image to Docker hub repository:
+
+   ![image](https://github.com/user-attachments/assets/c36e4127-70dd-4a00-aa02-7046898e4fe0)
+
