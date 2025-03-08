@@ -13,3 +13,9 @@
 4. created hello-world.yml:
 
    ![image](https://github.com/user-attachments/assets/20535943-6956-4fca-8355-8015cb7ae05e)
+
+5. created docker-pipeline.yml:
+
+   ![image](https://github.com/user-attachments/assets/69ffa18b-c220-4454-8ab9-aed0dc058897)
+
+6. 
