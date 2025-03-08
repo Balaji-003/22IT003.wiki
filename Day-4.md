@@ -26,4 +26,9 @@
 
    ![image](https://github.com/user-attachments/assets/becf781e-eeb6-46df-a68a-20105c0bb120)
 
+8. Updated docker-pipeline.yml:
+
+
+
+   ![image](https://github.com/user-attachments/assets/b30d02bb-9569-4a55-ba39-97808d9432e8)
 
