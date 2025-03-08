@@ -10,4 +10,6 @@
 
    ![image](https://github.com/user-attachments/assets/8af0a313-4039-46b8-a34c-12815c3b6b67)
 
-4. 
+4. created hello-world.yml:
+
+   ![image](https://github.com/user-attachments/assets/20535943-6956-4fca-8355-8015cb7ae05e)
