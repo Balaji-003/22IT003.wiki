@@ -14,8 +14,13 @@
 
    ![image](https://github.com/user-attachments/assets/bddc9ae0-a18c-4ef3-8cb2-23e4b73a2b68)
 
-5. created docker-pipeline.yml:
+5. Runned hello-world.yml:
+
+   ![image](https://github.com/user-attachments/assets/00644304-0ceb-404a-a3ef-27abfc6b4037)
+
+6. created docker-pipeline.yml:
 
    ![image](https://github.com/user-attachments/assets/69ffa18b-c220-4454-8ab9-aed0dc058897)
 
-6. 
+7. Runned docker-pipeline.yml:
+
