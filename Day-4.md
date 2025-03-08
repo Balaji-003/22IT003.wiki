@@ -8,3 +8,6 @@
 
 3. created ml-model.py in our repository:
 
+   ![image](https://github.com/user-attachments/assets/8af0a313-4039-46b8-a34c-12815c3b6b67)
+
+4. 
